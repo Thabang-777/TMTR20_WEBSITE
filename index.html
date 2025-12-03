@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    
+    <title>TMTR20 | Premium Business Group | Site Under Construction</title>
+    <link rel="icon" type="image/x-icon" href="images/iconography/">
+    <meta name="description" content="Welcome to TMTR20, a family-owned conglomerate specializing in real estate services and software/website development. Discover how we can help you today!">
+
+    <link rel="canonical" href="index.html">
+    <link rel="stylesheet" href="css-styles/index.css">
+    <link rel="stylesheet" href="css-styles/general.css">
+    <link rel="stylesheet" href="css-styles/utils.css">
+    <link rel="stylesheet" href="css-styles/header.css">
+    <link rel="stylesheet" href="css-styles/footer.css">
+
+    <script defer src="scripts/index.js"></script>
+    <script defer src="scripts/components.js"></script>
+      <!-- ✅ SEO Meta -->
+  <meta name="description" content="TMTR20 is a premium business group preparing to launch. Our site is under construction. Stay tuned for updates." />
+  <meta name="keywords" content="TMTR20, business group, under construction, company site, TMTR20 launch" />
+  <meta name="author" content="TMTR20" />
+
+  <!-- ✅ Open Graph (Facebook, LinkedIn) -->
+  <meta property="og:title" content="TMTR20 | Premium Business Group" />
+  <meta property="og:description" content="Our site is under construction. TMTR20 is preparing something exceptional." />
+  <meta property="og:image" content="https://yourdomain.com/og-image.jpg" />
+  <meta property="og:url" content="https://www.tmtr20.com" />
+  <meta property="og:type" content="website" />
+
+  <!-- ✅ Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="TMTR20 | Premium Business Group" />
+  <meta name="twitter:description" content="Site under construction. Launching soon." />
+  <meta name="twitter:image" content="https://yourdomain.com/og-image.jpg" />
+
+  <!-- ✅ Favicon -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+
+  <!-- ✅ Styles: Copy the same CSS from the previous version here -->
+  <!-- KEEP ALL THE STYLES and SCRIPT from the previous version, unchanged -->
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+  
+      body {
+        height: 100vh;
+        background: #000;
+        color: #fff;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        overflow: hidden;
+        position: relative;
+      }
+  
+      /* Starfield */
+      .stars {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        z-index: 0;
+      }
+  
+      .star {
+        position: absolute;
+        width: 2px;
+        height: 2px;
+        background: white;
+        animation: twinkle 2s infinite;
+        opacity: 0.8;
+      }
+  
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.3; }
+        50% { opacity: 1; }
+      }
+  
+      h1 {
+        font-size: 3.5rem;
+        margin-bottom: 1rem;
+        z-index: 1;
+        background: linear-gradient(to right, #FFD700, #fff, #FFD700);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: shimmer 3s infinite linear;
+      }
+  
+      @keyframes shimmer {
+        0% { background-position: -500px; }
+        100% { background-position: 500px; }
+      }
+  
+      p {
+        font-size: 1.2rem;
+        color: #ccc;
+        max-width: 600px;
+        margin-bottom: 2rem;
+        z-index: 1;
+      }
+  
+      .coming-soon {
+        background-color: #FFD700;
+        color: #000;
+        padding: 14px 32px;
+        border-radius: 30px;
+        font-weight: bold;
+        text-transform: uppercase;
+        box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        cursor: not-allowed;
+        z-index: 1;
+      }
+  
+      .coming-soon:hover {
+        transform: scale(1.05);
+        box-shadow: 0 6px 25px rgba(255, 215, 0, 0.5);
+      }
+  
+      /* Cityscape */
+      .cityscape {
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        height: 150px;
+        background: linear-gradient(to top, #FFD70022, transparent 40%);
+        z-index: 1;
+      }
+  
+      .buildings {
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        height: 100px;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: flex-end;
+        z-index: 2;
+      }
+  
+      .building {
+        background: #111;
+        border: 2px solid #FFD70044;
+        box-shadow: 0 0 10px #FFD70033;
+        width: 20px;
+        height: 60px;
+        animation: pulse 3s infinite ease-in-out alternate;
+      }
+  
+      .building:nth-child(2n) {
+        height: 90px;
+      }
+  
+      .building:nth-child(3n) {
+        height: 50px;
+      }
+  
+      @keyframes pulse {
+        0% { opacity: 0.8; }
+        100% { opacity: 1; }
+      }
+    </style>
+  
+  </head>
+  <body>
+    <div class="stars"></div>
+
+  <h1>🚧 Under Construction</h1>
+  <p>We’re building something incredible for the city that never sleeps. Check back soon!</p>
+  <div class="coming-soon">Coming Soon</div>
+
+  <!-- Cityscape -->
+  <div class="cityscape">
+    <div class="buildings">
+      <div class="building"></div>
+      <div class="building"></div>
+      <div class="building"></div>
+      <div class="building"></div>
+      <div class="building"></div>
+      <div class="building"></div>
+      <div class="building"></div>
+      <div class="building"></div>
+    </div>
+  </div>
+
+  <!-- Star Generator -->
+  <script>
+    const starContainer = document.querySelector('.stars');
+    for (let i = 0; i < 100; i++) {
+      const star = document.createElement('div');
+      star.classList.add('star');
+      star.style.top = Math.random() * 100 + '%';
+      star.style.left = Math.random() * 100 + '%';
+      star.style.animationDuration = (Math.random() * 3 + 1) + 's';
+      starContainer.appendChild(star);
+    }
+  </script>
+    <!-- <div class="hero-section">
+      <div class="hero-section-image-div">
+        <img class="hero-section-image" src="images/cityscape-2.webp">
+      </div>
+
+      <header-component></header-component>
+   
+      <div class="hero-section-text">
+        <p class="hero-text-1">Building a Legacy, Shaping the Future</p>
+        <p class="hero-text-2">Introducing TMTR20, a family-owned conglomerate committed to building a diverse portfolio of businesses that will shape the future. As we embark on this exciting journey, we aim to foster innovation, create opportunities, and leave a lasting impact across industries.</p>
+        <a href="vision.html">
+          <button class="learn-more-button">Discover</button>
+        </a>
+      </div>
+    </div> -->
+
+    <!-- <hero-section>
+      <span slot="background-image">
+        <img width="100vw" height="var(--hero-height)" class="hero-section-image" src="images/cityscape-2.webp"
+        alt="images/cityscape-2.webp">
+      </span>
+
+      <span slot="header-component">
+        <header-component></header-component>
+      </span>
+
+      <div class="hero-section-text">
+        <span slot="hero-text">
+          <p style="color: transparent;">this is just a placeholder</p>
+
+          <p class="hero-text-1">Building a Legacy, Shaping the Future</p>
+          <p class="hero-text-2">Introducing TMTR20, a family-owned conglomerate committed to building a diverse portfolio of businesses that will shape the future. As we embark on this exciting journey, we aim to foster innovation, create opportunities, and leave a lasting impact across industries.</p>
+          <a href="vision.html">
+            <button class="learn-more-button">Discover</button>
+          </a>
+        </span>
+      </div>
+
+    </hero-section>
+
+    <div class="about-us-div">
+      <div>
+        <p>About us</p>
+        <p class="about-us-text">About TMTR20 Investments</p>
+      </div>
+      <div>
+        <p class="about-us-text-2">TMTR20 was founded on the principles of integrity, collaboration, and long-term vision. Our story begins with a shared belief in the power of family values and entrepreneurship. With a commitment to sustainable growth and community-oriented practices, we are creating a foundation for future ventures that will make a positive difference in the world.</p>
+      </div>
+      <div>
+        <a href="about.html">
+          <button class="learn-more-button">Learn more</button>
+        </a>
+      </div>
+    </div> -->
+<!-- 
+    <div>
+      <p>Future Ventures and Opportunities</p>
+      <p>
+        As a conglomerate, we are exploring opportunities in real estate, technology, retail, and sustainable development. Our goal is to create a diverse portfolio that caters to a wide range of industries, all driven by innovation and growth.
+      </p>
+    </div> -->
+
+    
+<!-- 
+    <div class="footer">
+      <div class="quicklinks-section">
+        <p class="footer-headings">Quick links:</p>
+        <div class="links-div">
+          <a class="links" href="about.html">About us</a>
+          <a class="links" href="vision.html">Our vision</a>
+          <a class="links" href="leadership.html">Leadership</a>
+          <a class="links" href="news.html">News</a>
+          <a class="links" href="contact.html">Contact</a>
+        </div>
+      </div>
+
+      <div class="contact-section">
+        <div>
+          <p class="footer-headings">Contact details:</p>
+        </div>
+        <div>
+          <p>
+            Contact us at: 
+            <a class="contact-link" href="tel:+27 (67) 395-0722">
+              +27 (67) 395-0722 
+            </a>
+          </p>
+        </div>
+        <div>
+          <p>
+            Email us at: 
+            <a class="contact-link" href="https://mail.google.com/mail/?view=cm&fs=1&to=info@tmtr20.com">
+              info@tmtr20.com
+            </a>
+          </p>
+        </div>
+
+        <div class="connect-section">
+          <div>
+            
+          </div>
+          <p class="footer-headings">Connect with us:</p>
+          <div class="icon-grid">
+            <div>
+              <button class="icon-buttons">
+                <img class="connect-images" src="images/iconography/instagram-logo.png"> 
+              </button>
+            </div>
+            <div>
+              <button class="icon-buttons">
+                <img class="connect-images" src="images/iconography/facebook.png"> 
+              </button>
+            </div>
+            <div>
+              <a href="https://x.com/Tmtr20Social">
+                <button class="icon-buttons">
+                  <img class="connect-images" src="images/iconography/twitter.png"> 
+                </button>
+              </a>
+            </div>
+            <div>
+              <a href="https://www.youtube.com/@TMTR.20"> 
+                <button class="icon-buttons">
+                  <img class="connect-images" src="images/iconography/youtube.png"> 
+                </button>
+              </a>
+            </div>
+            <div> 
+              <button class="icon-buttons">
+                <img class="connect-images" src="images/iconography/whatsapp.png"> 
+              </button>
+            </div>
+            <div>
+              <button class="icon-buttons">
+                <img class="connect-images" src="images/iconography/blog.png"> 
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="services-section">
+        <p class="footer-headings">
+          Services:
+        </p>
+      </div>
+    </div> -->
+    <!-- <footer-component></footer-component> -->
+  </body>
+</html>
